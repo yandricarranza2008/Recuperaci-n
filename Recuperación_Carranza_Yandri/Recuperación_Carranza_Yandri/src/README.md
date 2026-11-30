@@ -55,9 +55,3 @@ Que un método sea `public` significa que es accesible desde cualquier otra clas
 * Documentación Javadoc `String`: https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html
 * Documentación Javadoc `Arrays`: https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/Arrays.html
 * Documentación Javadoc `LocalDate`: https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/time/LocalDate.html
-
----
-
-## Capturas de Ejecución
-
-*(Pega aquí las capturas de pantalla ejecutando cada opción del menú en tu terminal)*
